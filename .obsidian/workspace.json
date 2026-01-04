@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "asw_Assignment14.md",
+                "file": "asw_Assignment15.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "asw_Assignment14"
+              "title": "asw_Assignment15"
             }
           },
           {
@@ -27,16 +27,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "asw_Assignment15.md",
+                "file": "asw_Assignment13.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "asw_Assignment15"
+              "title": "asw_Assignment13"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -198,15 +197,28 @@
       "bases:Create new base": false
     }
   },
-  "active": "bbce06d9183947cf",
+  "active": "c30e8b8a82cfdf2b",
   "lastOpenFiles": [
-    "New folder",
+    "asw_Assignment17/build/CMakeFiles/Progress/2",
+    "asw_Assignment17/build/CMakeFiles/Progress/1",
+    "asw_Assignment17/build/CMakeFiles/Progress/10",
+    "asw_Assignment17/build/CMakeFiles/Progress/9",
+    "asw_Assignment17/build/CMakeFiles/Progress/8",
+    "asw_Assignment17/build/CMakeFiles/Progress/7",
+    "asw_Assignment17/build/CMakeFiles/Progress/6",
+    "asw_Assignment17/build/CMakeFiles/Progress/5",
+    "asw_Assignment17/build/CMakeFiles/Progress/4",
+    "asw_Assignment17/build/CMakeFiles/Progress/3",
+    "asw_Assignment17/build/CMakeFiles/Progress/count.txt",
+    "asw_Assignment17/README.md",
+    "asw_Assignment17/BUILD.md",
+    "asw_Assignment17/AutomotiveMusicPlayerEngine/README.md",
+    "asw_Assignment17/AutomotiveMusicPlayerEngine/BUILD.md",
+    "asw_Assignment12.md",
+    "asw_Assignment13.md",
     "asw_Assignment14.md",
     "asw_Assignment15.md",
-    "asw_Assignment13.md",
-    "asw_Assignment12.md",
     "asw_Assignment11.md",
-    "Untitled.canvas",
-    "Untitled.base"
+    "Untitled.canvas"
   ]
 }

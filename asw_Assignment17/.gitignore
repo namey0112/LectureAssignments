@@ -1,0 +1,11 @@
+# Build output
+/build/
+*.exe
+automotive_music_player_engine
+
+# IDE specific
+.vscode/
+
+# Documentation
+BUILD.md
+README.md
